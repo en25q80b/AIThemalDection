@@ -1,0 +1,11 @@
+#ifndef CERT_H_
+#define CERT_H_
+
+// Example placeholder certificate.
+// Replace the contents below with your actual DER certificate bytes.
+unsigned char server_crt_DER[1] = {
+  0x00
+};
+unsigned int server_crt_DER_len = 1;
+
+#endif // CERT_H_

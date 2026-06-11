@@ -1,0 +1,17 @@
+# PlatformIO and IDE directories
+.pio/
+.vscode/
+build/
+*.code-workspace
+
+# Compiled binary outputs
+*.bin
+*.elf
+*.hex
+
+# Credentials & Certificate Keys (Sensitive Data)
+src/cert.h
+src/private_key.h
+src/server.crt.der.bin
+src/data/server.crt.der
+src/data/server.key.der

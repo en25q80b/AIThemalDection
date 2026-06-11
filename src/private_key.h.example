@@ -1,0 +1,11 @@
+#ifndef PRIVATE_KEY_H_
+#define PRIVATE_KEY_H_
+
+// Example placeholder private key.
+// Replace the contents below with your actual DER private key bytes.
+unsigned char server_key_DER[1] = {
+  0x00
+};
+unsigned int server_key_DER_len = 1;
+
+#endif // PRIVATE_KEY_H_
